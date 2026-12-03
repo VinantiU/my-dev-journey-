@@ -14,3 +14,4 @@ This is my portfolio building journey. I am learning Git, GitHub and Web Develop
 - Git & GitHub
 Learning Python
 Interested in cloud computing
+Goal: become a full-stack developer
