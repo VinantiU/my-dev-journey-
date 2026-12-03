@@ -1,2 +1,15 @@
-# my-dev-journey-
-My PB journey  - Learning GitHub
+# My Dev Journey 🚀
+
+Hello! I am Vinanti.
+
+This is my portfolio building journey. I am learning Git, GitHub and Web Development.
+
+## My Goals
+- Learn Git and GitHub
+- Build Portfolio Website
+- Learn Web Development
+
+## Skills I am Learning
+- HTML, CSS, JavaScript
+- Git & GitHub
+- 
