@@ -12,4 +12,4 @@ This is my portfolio building journey. I am learning Git, GitHub and Web Develop
 ## Skills I am Learning
 - HTML, CSS, JavaScript
 - Git & GitHub
-- 
+Learning Python
